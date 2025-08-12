@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Staff Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>School Teacher/ Staff Registration under Sub Divisional Education Office, Aizawl West</h1>
+        <div class="form-container">
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="slNo">Sl. No.</label>
+                    <input type="number" id="slNo" name="slNo" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="employee">Employee Name</label>
+                    <input type="text" id="employee" name="employee" required>
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="" disabled selected>Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="father">Father's Name</label>
+                    <input type="text" id="father" name="father" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Personal Address</label>
+                    <textarea id="address" name="address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="designation">Designation</label>
+                    <select id="designation" name="designation" required>
+                        <option value="" disabled selected>Select Designation</option>
+                        <option value="Headmaster">Headmaster</option>
+                        <option value="Teacher">Teacher</option>
+                        <option value="Hindi Teacher">Hindi Teacher</option>
+                        <option value="WE Teacher">WE Teacher</option>
+                        <option value="IV Grade">IV Grade</option>
+                        <option value="Casual Teacher">Casual Teacher</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile No.</label>
+                    <input type="tel" id="mobile" name="mobile" required>
+                </div>
+                <div class="form-group">
+                    <label for="status">Status</label>
+                    <select id="status" name="status" required>
+                        <option value="" disabled selected>Select Status</option>
+                        <option value="Regular">Regular</option>
+                        <option value="Samagra">Samagra</option>
+                        <option value="CSS">CSS</option>
+                        <option value="P.E">P.E</option>
+                        <option value="Contract">Contract</option>
+                        <option value="M.R.">M.R.</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="qualification">Educational Qualification</label>
+                    <input type="text" id="qualification" name="qualification" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject Taught</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Select Subject</option>
+                        <option value="Maths">Maths</option>
+                        <option value="Science">Science</option>
+                        <option value="English">English</option>
+                        <option value="G.K">G.K</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="SS">SS</option>
+                        <option value="Art">Art</option>
+                        <option value="Mizo">Mizo</option>
+                        <option value="Multiple Subject">Multiple Subject</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+                <div class="form-group">
+                    <label for="school">Name of School</label>
+                    <input type="text" id="school" name="school" required>
+                </div>
+                <div class="form-group">
+                    <label for="workAddress">Work Address</label>
+                    <textarea id="workAddress" name="workAddress" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="management">Management (for School)</label>
+                    <select id="management" name="management" required>
+                        <option value="" disabled selected>Select Management</option>
+                        <option value="Govt.">Govt.</option>
+                        <option value="Deficit">Deficit</option>
+                        <option value="Adhoc Aided">Adhoc Aided</option>
+                        <option value="Lumpsum Aided">Lumpsum Aided</option>
+                        <option value="Samagra">Samagra</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="appointmentDate">Date of Appointment</label>
+                    <input type="date" id="appointmentDate" name="appointmentDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="joiningDate">Date of Joining to Service</label>
+                    <input type="date" id="joiningDate" name="joiningDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="post">Date of joining to present post</label>
+                    <input type="date" id="post" name="post" required>
+                </div>
+                <div class="form-group">
+                    <label for="remarks">Remarks</label>
+                    <textarea id="remarks" name="remarks"></textarea>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit" id="submitBtn">Register</button>
+                    <button type="reset" id="resetBtn">Reset</button>
+                </div>
+            </form>
+        </div>
+        <div class="table-container">
+            <h2>Registered Teacher/ Staff</h2>
+            <div class="table-actions">
+                <button id="exportExcelBtn" class="export-btn">Export to Excel</button>
+            </div>
+            <table id="staffTable">
+                <thead>
+                    <tr>
+                        <th>Sl. No.</th>
+                        <th>Employee</th>
+                        <th>Gender</th>
+                        <th>Father</th>
+                        <th>Personal Address</th>
+                        <th>Designation</th>
+                        <th>Mobile No.</th>
+                        <th>Status</th>
+                        <th>Educational Qualification</th>
+                        <th>Subject Taught</th>
+                        <th>Date of Birth</th>
+                        <th>Name of School</th>
+                        <th>Work Address</th>
+                        <th>Management (for School)</th>
+                        <th>Date of Appointment</th>
+                        <th>Date of Joining to Service</th>
+                        <th>Post</th>
+                        <th>Remarks</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Table data will be populated here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <!-- SheetJS library for Excel export -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
